@@ -1,0 +1,149 @@
+.suggestions-panel {}
+
+.priority-filters {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.pf-btn {
+  padding: 7px 14px;
+  border-radius: 8px;
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  color: var(--text-2);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: var(--font-body);
+}
+
+.pf-btn:hover { color: var(--text-0); border-color: var(--border-bright); }
+.pf-btn.active { background: var(--bg-3); color: var(--text-0); border-color: var(--border-bright); }
+
+.suggestions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.suggestion-card {
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.suggestion-card:hover {
+  border-color: var(--border-bright);
+}
+
+.suggestion-card.open {
+  border-color: var(--p-border, var(--border-bright));
+  background: var(--bg-3);
+}
+
+.suggestion-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 18px;
+}
+
+.suggestion-type-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background: var(--p-bg, var(--bg-3));
+  border: 1px solid var(--p-border, var(--border));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--p-color, var(--text-1));
+  flex-shrink: 0;
+}
+
+.suggestion-meta { flex: 1; min-width: 0; }
+
+.suggestion-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-0);
+  margin-bottom: 3px;
+}
+
+.suggestion-type-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-3);
+  text-transform: capitalize;
+}
+
+.suggestion-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.priority-badge {
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.expand-icon {
+  color: var(--text-3);
+  display: flex;
+  align-items: center;
+  transition: transform 0.2s;
+}
+
+.expand-icon.rotated { transform: rotate(180deg); }
+
+.suggestion-body {
+  padding: 0 18px 16px 68px;
+  border-top: 1px solid var(--bg-0);
+  animation: fadeUp 0.2s ease;
+}
+
+.suggestion-body p {
+  font-size: 14px;
+  color: var(--text-1);
+  line-height: 1.7;
+  padding-top: 12px;
+}
+
+/* Empty state */
+.suggestions-empty {
+  text-align: center;
+  padding: 60px 40px;
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.empty-icon {
+  font-size: 40px;
+  color: var(--green);
+  margin-bottom: 16px;
+}
+
+.suggestions-empty h3 {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.suggestions-empty p {
+  color: var(--text-2);
+  font-size: 14px;
+}
